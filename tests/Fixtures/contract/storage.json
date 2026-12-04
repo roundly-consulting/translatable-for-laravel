@@ -1,0 +1,232 @@
+[
+    {
+        "input": [
+            [
+                "en",
+                "Investing"
+            ],
+            [
+                "sk",
+                "Investovanie"
+            ]
+        ],
+        "stored": "{\"en\":\"Investing\",\"sk\":\"Investovanie\"}"
+    },
+    {
+        "input": [
+            [
+                "sk",
+                "b"
+            ],
+            [
+                "en",
+                "a"
+            ]
+        ],
+        "stored": "{\"sk\":\"b\",\"en\":\"a\"}"
+    },
+    {
+        "input": [
+            [
+                "en",
+                ""
+            ],
+            [
+                "sk",
+                null
+            ],
+            [
+                "de",
+                "x"
+            ]
+        ],
+        "stored": "{\"de\":\"x\"}"
+    },
+    {
+        "input": [],
+        "stored": "{}"
+    },
+    {
+        "input": [
+            [
+                "en",
+                ""
+            ],
+            [
+                "sk",
+                null
+            ]
+        ],
+        "stored": "{}"
+    },
+    {
+        "input": [
+            [
+                "en",
+                5
+            ],
+            [
+                "sk",
+                1.5
+            ],
+            [
+                "de",
+                -0.0
+            ],
+            [
+                "fr",
+                0
+            ],
+            [
+                "it",
+                1.0e+20
+            ],
+            [
+                "es",
+                0.30000000000000004
+            ]
+        ],
+        "stored": "{\"en\":\"5\",\"sk\":\"1.5\",\"de\":\"-0\",\"fr\":\"0\",\"it\":\"1.0E+20\",\"es\":\"0.3\"}"
+    },
+    {
+        "input": [
+            [
+                "sk",
+                "a/b \"q\" \\ \n\t\r\b\f\u001f é Čaj 😀 <>&'"
+            ]
+        ],
+        "stored": "{\"sk\":\"a/b \\\"q\\\" \\\\ \\n\\t\\r\\b\\f\\u001f é Čaj 😀 <>&'\"}"
+    },
+    {
+        "input": [
+            [
+                "en",
+                "line\u2028separator\u2029end"
+            ]
+        ],
+        "stored": "{\"en\":\"line\\u2028separator\\u2029end\"}"
+    },
+    {
+        "input": [
+            [
+                "en_US",
+                "x"
+            ],
+            [
+                "pt-BR",
+                "y"
+            ],
+            [
+                "zh_Hans_CN",
+                "z"
+            ]
+        ],
+        "stored": "{\"en_US\":\"x\",\"pt-BR\":\"y\",\"zh_Hans_CN\":\"z\"}"
+    },
+    {
+        "input": [
+            [
+                "en",
+                "x"
+            ],
+            [
+                "en US",
+                "y"
+            ]
+        ],
+        "error": "invalid_locale"
+    },
+    {
+        "input": [
+            [
+                "en",
+                "x"
+            ],
+            [
+                "en\n",
+                "y"
+            ]
+        ],
+        "error": "invalid_locale"
+    },
+    {
+        "input": [
+            [
+                "<script>",
+                "x"
+            ]
+        ],
+        "error": "invalid_locale"
+    },
+    {
+        "input": [
+            [
+                "bad key",
+                null
+            ]
+        ],
+        "error": "invalid_locale"
+    },
+    {
+        "input": [
+            [
+                "",
+                "x"
+            ]
+        ],
+        "error": "invalid_locale"
+    },
+    {
+        "input": [
+            [
+                "EN",
+                "x"
+            ]
+        ],
+        "error": "invalid_locale"
+    },
+    {
+        "input": [
+            [
+                "en",
+                true
+            ]
+        ],
+        "error": "invalid_value"
+    },
+    {
+        "input": [
+            [
+                "en",
+                false
+            ]
+        ],
+        "error": "invalid_value"
+    },
+    {
+        "input": [
+            [
+                "en",
+                [
+                    "x"
+                ]
+            ]
+        ],
+        "error": "invalid_value"
+    },
+    {
+        "input": [
+            [
+                "sk",
+                "ok"
+            ],
+            [
+                "en",
+                {
+                    "nested": "x"
+                }
+            ]
+        ],
+        "error": "invalid_value"
+    }
+]

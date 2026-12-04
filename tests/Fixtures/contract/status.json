@@ -1,0 +1,1505 @@
+[
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": false,
+        "row": [],
+        "missing": {
+            "name": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: en, sk, de</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: en, sk, de</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [
+                "sk",
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "sk",
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.1111111111111111,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: en, sk, de</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: en, sk, de</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "sk",
+                "de"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "sk",
+                "de"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.3333333333333333,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk, de</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk, de</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ],
+                [
+                    "sk",
+                    "investovanie"
+                ],
+                [
+                    "de",
+                    "investieren"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ],
+                [
+                    "fr",
+                    "Investir"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.6666666666666666,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: en, sk, de</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: en, sk, de</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": true,
+        "row": [],
+        "missing": {
+            "name": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: en, sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [
+                "sk",
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "sk",
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.16666666666666666,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk, de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ],
+            "slug": [
+                "sk",
+                "de"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "de"
+            ],
+            "description": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.3333333333333333,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: de</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: en, sk, de</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ],
+                [
+                    "sk",
+                    "investovanie"
+                ],
+                [
+                    "de",
+                    "investieren"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [
+            "en",
+            "sk",
+            "de"
+        ],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ],
+                [
+                    "fr",
+                    "Investir"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": [
+                "en",
+                "sk",
+                "de"
+            ]
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": false,
+        "row": [],
+        "missing": {
+            "name": [
+                "sk",
+                "en"
+            ],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "sk",
+                "en"
+            ],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk, en</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk, en</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [
+                "sk"
+            ],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "sk"
+            ],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.16666666666666666,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk, en</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk, en</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk"
+            ]
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.5,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ],
+                [
+                    "sk",
+                    "investovanie"
+                ],
+                [
+                    "de",
+                    "investieren"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ],
+                [
+                    "fr",
+                    "Investir"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.6666666666666666,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk, en</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"slug\">slug: sk, en</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": true,
+        "row": [],
+        "missing": {
+            "name": [
+                "sk",
+                "en"
+            ],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "sk",
+                "en"
+            ],
+            "description": [
+                "sk",
+                "en"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk, en</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [
+                "sk"
+            ],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "missing_translations": {
+            "name": [
+                "sk"
+            ],
+            "description": [
+                "sk",
+                "en"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.25,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"name\">name: sk</span>\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [
+                "sk",
+                "en"
+            ],
+            "slug": [
+                "sk"
+            ]
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [
+                "sk",
+                "en"
+            ]
+        },
+        "fully_translated": false,
+        "completeness": 0.5,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n            </span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--incomplete\">\n                    <span class=\"translatable-status__field\" data-field=\"description\">description: sk, en</span>\n            </span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ],
+                [
+                    "sk",
+                    "investovanie"
+                ],
+                [
+                    "de",
+                    "investieren"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ],
+                [
+                    "fr",
+                    "Investir"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": [
+                "sk",
+                "en"
+            ]
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": false,
+        "row": [],
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ],
+                [
+                    "sk",
+                    "investovanie"
+                ],
+                [
+                    "de",
+                    "investieren"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": false,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ],
+                [
+                    "fr",
+                    "Investir"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": true,
+        "row": [],
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ],
+            "slug": [
+                [
+                    "en",
+                    "investing"
+                ],
+                [
+                    "sk",
+                    "investovanie"
+                ],
+                [
+                    "de",
+                    "investieren"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    },
+    {
+        "supported": [],
+        "exclude_slug": true,
+        "row": {
+            "name": [
+                [
+                    "en",
+                    "Investing"
+                ],
+                [
+                    "sk",
+                    "Investovanie"
+                ],
+                [
+                    "de",
+                    "Investieren"
+                ],
+                [
+                    "fr",
+                    "Investir"
+                ]
+            ],
+            "description": [
+                [
+                    "en",
+                    "A guide"
+                ],
+                [
+                    "sk",
+                    "Sprievodca"
+                ],
+                [
+                    "de",
+                    "Ein Leitfaden"
+                ]
+            ]
+        },
+        "missing": {
+            "name": [],
+            "description": [],
+            "slug": []
+        },
+        "missing_translations": {
+            "name": [],
+            "description": []
+        },
+        "fully_translated": true,
+        "completeness": 1.0,
+        "html": {
+            "en": "<span class=\"translatable-status translatable-status--complete\">All locales translated.</span>\n",
+            "sk": "<span class=\"translatable-status translatable-status--complete\">Preložené do všetkých jazykov.</span>\n"
+        }
+    }
+]

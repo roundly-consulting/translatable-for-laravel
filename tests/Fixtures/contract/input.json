@@ -1,0 +1,498 @@
+[
+    {
+        "input": "Hello",
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": [
+            [
+                "en",
+                "Hello"
+            ]
+        ]
+    },
+    {
+        "input": "",
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": 5,
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": null,
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": true,
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": {
+            "en": "a",
+            "sk": "",
+            "de": "x",
+            "fr": null,
+            "cs": 5
+        },
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": [
+            [
+                "en",
+                "a"
+            ]
+        ]
+    },
+    {
+        "input": {
+            "sk": "b",
+            "en": "a"
+        },
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": [
+            [
+                "sk",
+                "b"
+            ],
+            [
+                "en",
+                "a"
+            ]
+        ]
+    },
+    {
+        "input": [
+            "a",
+            "b"
+        ],
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": {
+            "en": [
+                "nested"
+            ],
+            "sk": "ok"
+        },
+        "current": "en",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": [
+            [
+                "sk",
+                "ok"
+            ]
+        ]
+    },
+    {
+        "input": "Hello",
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": "",
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": 5,
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": null,
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": true,
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": {
+            "en": "a",
+            "sk": "",
+            "de": "x",
+            "fr": null,
+            "cs": 5
+        },
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": [
+            [
+                "en",
+                "a"
+            ]
+        ]
+    },
+    {
+        "input": {
+            "sk": "b",
+            "en": "a"
+        },
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": [
+            [
+                "sk",
+                "b"
+            ],
+            [
+                "en",
+                "a"
+            ]
+        ]
+    },
+    {
+        "input": [
+            "a",
+            "b"
+        ],
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": []
+    },
+    {
+        "input": {
+            "en": [
+                "nested"
+            ],
+            "sk": "ok"
+        },
+        "current": "de",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "map": [
+            [
+                "sk",
+                "ok"
+            ]
+        ]
+    },
+    {
+        "input": "Hello",
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": [
+            [
+                "en",
+                "Hello"
+            ]
+        ]
+    },
+    {
+        "input": "",
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": 5,
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": null,
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": true,
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": {
+            "en": "a",
+            "sk": "",
+            "de": "x",
+            "fr": null,
+            "cs": 5
+        },
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": [
+            [
+                "en",
+                "a"
+            ]
+        ]
+    },
+    {
+        "input": {
+            "sk": "b",
+            "en": "a"
+        },
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": [
+            [
+                "sk",
+                "b"
+            ],
+            [
+                "en",
+                "a"
+            ]
+        ]
+    },
+    {
+        "input": [
+            "a",
+            "b"
+        ],
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": {
+            "en": [
+                "nested"
+            ],
+            "sk": "ok"
+        },
+        "current": "en",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": [
+            [
+                "sk",
+                "ok"
+            ]
+        ]
+    },
+    {
+        "input": "Hello",
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": "",
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": 5,
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": null,
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": true,
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": {
+            "en": "a",
+            "sk": "",
+            "de": "x",
+            "fr": null,
+            "cs": 5
+        },
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": [
+            [
+                "en",
+                "a"
+            ]
+        ]
+    },
+    {
+        "input": {
+            "sk": "b",
+            "en": "a"
+        },
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": [
+            [
+                "sk",
+                "b"
+            ],
+            [
+                "en",
+                "a"
+            ]
+        ]
+    },
+    {
+        "input": [
+            "a",
+            "b"
+        ],
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": []
+    },
+    {
+        "input": {
+            "en": [
+                "nested"
+            ],
+            "sk": "ok"
+        },
+        "current": "de",
+        "supported": [
+            "sk",
+            "en",
+            "cs"
+        ],
+        "map": [
+            [
+                "sk",
+                "ok"
+            ]
+        ]
+    }
+]

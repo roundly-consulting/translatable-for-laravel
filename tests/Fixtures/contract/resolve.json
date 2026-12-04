@@ -1,0 +1,8642 @@
+[
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "en",
+            "sk"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "D"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "A"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "5"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [
+            "sk",
+            "en"
+        ],
+        "value": "P"
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"E\",\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"sk\":\"S\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"de\":\"D\",\"fr\":\"F\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "D"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"zz\":\"Z\",\"aa\":\"A\",\"cs\":\"C\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "A"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":\"\",\"sk\":\"S\",\"de\":null}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "S"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"en\":5,\"de\":true,\"fr\":1.5}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "5"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "en",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "sk",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": null
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "de",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "E"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "none",
+        "supported": [],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "fallback",
+        "supported": [],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "en",
+        "mode": "any",
+        "supported": [],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "none",
+        "supported": [],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "fallback",
+        "supported": [],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "de",
+        "mode": "any",
+        "supported": [],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "none",
+        "supported": [],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "fallback",
+        "supported": [],
+        "value": "P"
+    },
+    {
+        "map": "{\"pt-BR\":\"P\",\"en\":\"E\"}",
+        "locale": "pt-BR",
+        "fallback": "",
+        "mode": "any",
+        "supported": [],
+        "value": "P"
+    }
+]
